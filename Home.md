@@ -4,4 +4,4 @@ Edited from website
 
 Edited from commmand line
 
-[child](Will-be-a-child.md)
+[child](Will-be-a-child)
